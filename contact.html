@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inchara C | Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="logo" href="index.html">IC</a>
+    <button class="menu-toggle" aria-label="Open menu">MENU</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-Data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle">🌙 DARK</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="section-title">Contact</h1>
+
+  <div class="grid">
+    <section class="card reveal">
+      <h2>▶ Direct Channels</h2>
+      <p>📧 <a data-mailto>
+        <span data-bind="email"></span></a></p>
+      <p>📞 <span data-bind="phone"></span></p>
+      <p>📍 <span data-bind="location"></span></p>
+      <p>
+        <a class="btn alt" data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" data-link="github" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </section>
+
+    <section class="card reveal">
+      <h2>▶ Send a Message</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <p class="error" id="err-name"></p>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+        <p class="error" id="err-email"></p>
+
+        <label for="subject">Subject</label>
+        <input id="subject" type="text" placeholder="What is this about?">
+        <p class="error" id="err-subject"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="At least 10 characters"></textarea>
+        <p class="error" id="err-message"></p>
+
+        <button class="btn" type="submit">Send ▶</button>
+        <p class="success" id="form-success"></p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <p>© 2026 Inchara C · Built with HTML, CSS, JavaScript &amp; jQuery</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

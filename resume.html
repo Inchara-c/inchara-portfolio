@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inchara C | Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="logo" href="index.html">IC</a>
+    <button class="menu-toggle" aria-label="Open menu">MENU</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-Data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle">🌙 DARK</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card reveal">
+    <h1 data-bind="name"></h1>
+    <p class="subtitle" data-bind="title"></p>
+    <p>
+      <span data-bind="email"></span> · <span data-bind="phone"></span> · <span data-bind="location"></span>
+    </p>
+    <p>
+      <a data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a data-link="github" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>▶ Career Objective</h2>
+    <p data-bind="objective"></p>
+  </section>
+
+  <section class="card">
+    <h2>▶ Education</h2>
+    <table>
+      <thead><tr><th>Qualification</th><th>Institution</th><th>Year</th></tr></thead>
+      <tbody id="edu-body"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>▶ Skills</h2>
+    <div id="skills-list"></div>
+  </section>
+
+  <section class="card">
+    <h2>▶ Academic Projects</h2>
+    <table>
+      <thead><tr><th>Project</th><th>Description</th><th>Technologies</th></tr></thead>
+      <tbody id="resume-projects"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>▶ Certifications</h2>
+    <ul class="plain" id="cert-list"></ul>
+  </section>
+
+  <section class="card">
+    <h2>▶ Achievements</h2>
+    <ul class="plain" id="ach-list"></ul>
+  </section>
+</main>
+
+<footer class="site">
+  <p>© 2026 Inchara C · Built with HTML, CSS, JavaScript &amp; jQuery</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

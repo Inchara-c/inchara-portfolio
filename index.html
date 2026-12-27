@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inchara C | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="logo" href="index.html">IC</a>
+    <button class="menu-toggle" aria-label="Open menu">MENU</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-Data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle">🌙 DARK</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="reveal">
+      <p class="kicker">PLAYER 1 READY ▶</p>
+      <h1 data-bind="name"></h1>
+      <p class="subtitle" data-bind="title"></p>
+      <p data-bind="intro"></p>
+      <p>
+        <a class="btn" href="resume.html">View Resume</a>
+        <a class="btn alt" href="contact.html">Contact Me</a>
+      </p>
+      <p>
+        <a data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a data-link="github" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+    <div>
+      <div class="avatar-frame">IC</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">▶ Quick Stats</h2>
+    <div class="grid" id="highlights"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <p>© 2026 Inchara C · Built with HTML, CSS, JavaScript &amp; jQuery</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
